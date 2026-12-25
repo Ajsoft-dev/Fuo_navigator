@@ -31,8 +31,8 @@
   },
 
   {
-   "id": "adoola-hostel",
-   "name": "Adoola Hostel",
+   "id": "adeola-hostel",
+   "name": "Adeola Hostel",
    "category": "Hostel",
    "aliases": [],
    "lat": null,
@@ -41,8 +41,8 @@
   },
 
   {
-   "id": "female-hostel",
-   "name": "Female Hostel",
+   "id": "akewusola-hostel",
+   "name": "Akewusola Hostel",
    "category": "Hostel",
    "aliases": [],
    "lat": null,
@@ -113,7 +113,7 @@
 
   {
    "id": "admission-office",
-   "name": "Admission Office/Student Affairs",
+   "name": "Admission Office / Student Affairs",
    "category": "Administration",
    "aliases": [],
    "lat": null,
@@ -242,7 +242,7 @@
 
 {
    "id": "gbadunemie",
-   "name": "GBADUNEMIE",
+   "name": "Gbadunemie",
    "category": "Food & Refreshment",
    "aliases": [],
    "lat": null,
