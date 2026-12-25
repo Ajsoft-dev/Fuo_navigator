@@ -1,0 +1,1 @@
+import {places} from "../../../../lib/campus";export async function GET(_:Request,{params}:{params:Promise<{id:string}>}){const {id}=await params;const p=places.find(x=>x.id===id);return p?Response.json(p):Response.json({error:"Not found"},{status:404})}

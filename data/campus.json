@@ -1,0 +1,285 @@
+{
+ "locations": [
+  {
+   "id": "old-gate",
+   "name": "Old Gate",
+   "category": "Gate & Entrance",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "new-gate",
+   "name": "New Gate",
+   "category": "Gate & Entrance",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "adegunwa-hostel",
+   "name": "Adegunwa Hostel",
+   "category": "Hostel",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "adoola-hostel",
+   "name": "Adoola Hostel",
+   "category": "Hostel",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "female-hostel",
+   "name": "Female Hostel",
+   "category": "Hostel",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "jubrila-hostel",
+   "name": "Jubrila Hostel",
+   "category": "Hostel",
+   "aliases": [
+    "Jubrila Ayinla Hall",
+    "Ayinla Hall"
+   ],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "library",
+   "name": "Library",
+   "category": "Academic",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "lr",
+   "name": "LR",
+   "category": "Academic",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "pf",
+   "name": "PF",
+   "category": "Academic",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  {
+   "id": "sambo",
+   "name": "SAMBO",
+   "category": "Academic",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  {
+   "id": "etiosa",
+   "name": "Etiosa",
+   "category": "Academic",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "admission-office",
+   "name": "Admission Office/Student Affairs",
+   "category": "Administration",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "senate-building",
+   "name": "Senate Building",
+   "category": "Administration",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false,
+   "image": "Fuo-pt-list-of-courses.jpg"
+  },
+
+  {
+   "id": "coaed",
+   "name": "COAED",
+   "category": "Administration",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "cobhmes",
+   "name": "COBHMES",
+   "category": "Administration",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "comas",
+   "name": "COMAS",
+   "category": "Administration",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "colaw",
+   "name": "COLAW",
+   "category": "Administration",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  
+
+  {
+   "id": "conas",
+   "name": "CONAS",
+   "category": "Administration",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "ict",
+   "name": "ICT",
+   "category": "ICT & Technology",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  {
+   "id": "mosque",
+   "name": "Mosque",
+   "category": "Place of Worship",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "convocation",
+   "name": "Convocation Building",
+   "category": "Events & Ceremonies",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  {
+   "id": "field",
+   "name": "Field",
+   "category": "Sports & Recreation",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  {
+   "id": "mama-bee",
+   "name": "Mama Bee",
+   "category": "Food & Refreshment",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "adrafort",
+   "name": "Adrafort",
+   "category": "Food & Refreshment",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+{
+   "id": "gbadunemie",
+   "name": "GBADUNEMIE",
+   "category": "Food & Refreshment",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "nimbe-adedipe-hostel",
+   "name": "Nimbe Adedipe Hostel",
+   "category": "Hostel",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+
+  {
+   "id": "ishaq-oloyede-hostel",
+   "name": "Ishaq Oloyede Hostel",
+   "category": "Hostel",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  {
+   "id": "yusuf-ali-hostel",
+   "name": "Yusuf Ali Hostel",
+   "category": "Hostel",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  }
+
+ ],
+ "junctions": [],
+ "edges": []
+}
