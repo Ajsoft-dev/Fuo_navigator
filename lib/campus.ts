@@ -31,3 +31,7 @@ export function route(from:string,to:string,ps=points,es=edges){
  const path=[to];while(path[0]!==from)path.unshift(prev.get(path[0])!);
  return{meters:Math.round(dist.get(to)!),path:path.map(id=>m.get(id)!)};
 }
+
+
+
+

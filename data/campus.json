@@ -5,51 +5,46 @@
    "name": "Old Gate",
    "category": "Gate & Entrance",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7431813,
+   "lng": 4.5468583,
+   "verified": true
   },
-
   {
    "id": "new-gate",
    "name": "New Gate",
    "category": "Gate & Entrance",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7472277,
+   "lng": 4.545153,
+   "verified": true
   },
-
   {
    "id": "adegunwa-hostel",
    "name": "Adegunwa Hostel",
    "category": "Hostel",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7460028,
+   "lng": 4.5425272,
+   "verified": true
   },
-
   {
    "id": "adeola-hostel",
    "name": "Adeola Hostel",
    "category": "Hostel",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.74563,
+   "lng": 4.5434327,
+   "verified": true
   },
-
   {
    "id": "akewusola-hostel",
    "name": "Akewusola Hostel",
    "category": "Hostel",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7470333,
+   "lng": 4.5427085,
+   "verified": true
   },
-
   {
    "id": "jubrila-hostel",
    "name": "Jubrila Hostel",
@@ -58,21 +53,19 @@
     "Jubrila Ayinla Hall",
     "Ayinla Hall"
    ],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7464134,
+   "lng": 4.5434331,
+   "verified": true
   },
-
   {
-   "id": "library",
-   "name": "Library",
+   "id": "school-library",
+   "name": "School Library",
    "category": "Academic",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7436042,
+   "lng": 4.5453666,
+   "verified": true
   },
-
   {
    "id": "lr",
    "name": "LR",
@@ -82,97 +75,88 @@
    "lng": null,
    "verified": false
   },
-
   {
    "id": "pf",
    "name": "PF",
    "category": "Academic",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7443683,
+   "lng": 4.546637,
+   "verified": true
   },
   {
    "id": "sambo",
    "name": "SAMBO",
    "category": "Academic",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7437467,
+   "lng": 4.5449609,
+   "verified": true
   },
   {
    "id": "etiosa",
-   "name": "Etiosa",
+   "name": "ETI-OSA",
    "category": "Academic",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7444733,
+   "lng": 4.5449566,
+   "verified": true
   },
-
   {
    "id": "admission-office",
    "name": "Admission Office / Student Affairs",
    "category": "Administration",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7445008,
+   "lng": 4.5472187,
+   "verified": true
   },
-
   {
    "id": "senate-building",
    "name": "Senate Building",
    "category": "Administration",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false,
+   "lat": 7.7434477,
+   "lng": 4.5466363,
+   "verified": true,
    "image": "Fuo-pt-list-of-courses.jpg"
   },
-
   {
    "id": "coaed",
    "name": "COAED",
    "category": "Administration",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7448015,
+   "lng": 4.5451996,
+   "verified": true
   },
-
   {
-   "id": "cobhmes",
-   "name": "COBHMES",
+   "id": "cobmhes",
+   "name": "COBMHES",
    "category": "Administration",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7455108,
+   "lng": 4.5461384,
+   "verified": true
   },
-
   {
    "id": "comas",
    "name": "COMAS",
    "category": "Administration",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7439297,
+   "lng": 4.5472613,
+   "verified": true
   },
-
   {
    "id": "colaw",
    "name": "COLAW",
    "category": "Administration",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7451865,
+   "lng": 4.5465649,
+   "verified": true
   },
-  
-
   {
    "id": "conas",
    "name": "CONAS",
@@ -182,7 +166,6 @@
    "lng": null,
    "verified": false
   },
-
   {
    "id": "ict",
    "name": "ICT",
@@ -193,63 +176,51 @@
    "verified": false
   },
   {
-   "id": "mosque",
-   "name": "Mosque",
+   "id": "masjid",
+   "name": "Masjid",
    "category": "Place of Worship",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7446437,
+   "lng": 4.5443373,
+   "verified": true
   },
 
-  {
-   "id": "convocation",
-   "name": "Convocation Building",
-   "category": "Events & Ceremonies",
-   "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
-  },
   {
    "id": "field",
    "name": "Field",
    "category": "Sports & Recreation",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7429261,
+   "lng": 4.5451494,
+   "verified": true
   },
   {
    "id": "mama-bee",
    "name": "Mama Bee",
    "category": "Food & Refreshment",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7441978,
+   "lng": 4.5475499,
+   "verified": true
   },
-
   {
    "id": "adrafort",
    "name": "Adrafort",
    "category": "Food & Refreshment",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7449673,
+   "lng": 4.5431229,
+   "verified": true
   },
-
-{
+  {
    "id": "gbadunemie",
    "name": "Gbadunemie",
    "category": "Food & Refreshment",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.744038,
+   "lng": 4.5474782,
+   "verified": true
   },
-
   {
    "id": "nimbe-adedipe-hostel",
    "name": "Nimbe Adedipe Hostel",
@@ -259,15 +230,14 @@
    "lng": null,
    "verified": false
   },
-
   {
    "id": "ishaq-oloyede-hostel",
    "name": "Ishaq Oloyede Hostel",
    "category": "Hostel",
    "aliases": [],
-   "lat": null,
-   "lng": null,
-   "verified": false
+   "lat": 7.7422311,
+   "lng": 4.5445291,
+   "verified": true
   },
   {
    "id": "yusuf-ali-hostel",
@@ -277,9 +247,88 @@
    "lat": null,
    "lng": null,
    "verified": false
+  },
+  {
+   "id": "boys-kitchen",
+   "name": "Boys Kitchen",
+   "category": "Food & Refreshment",
+   "aliases": [],
+   "lat": 7.7466071,
+   "lng": 4.5425272,
+   "verified": true
+  },
+  {
+   "id": "ajiboye-hostel",
+   "name": "Alhaji Tiamiyu Ajiboye Hostel",
+   "category": "Hostel",
+   "aliases": [],
+   "lat": 7.7453055,
+   "lng": 4.542962,
+   "verified": true
+  },
+  {
+   "id": "cbt-hub",
+   "name": "CBT HUB",
+   "category": "ICT & Technology",
+   "aliases": [],
+   "lat": 7.7463343,
+   "lng": 4.5458742,
+   "verified": true
+  },
+  {
+   "id": "auditorium",
+   "name": "Auditorium",
+   "category": "Events & Ceremonies",
+   "aliases": [],
+   "lat": 7.7456536,
+   "lng": 4.5454032,
+   "verified": true
+  },
+  {
+   "id": "health-centre",
+   "name": "Health Centre",
+   "category": "Health",
+   "aliases": [
+    "Clinic"
+   ],
+   "lat": 7.74465,
+   "lng": 4.5434039,
+   "verified": true
+  },
+  {
+   "id": "staff-quarter",
+   "name": "Staff Quarter",
+   "category": "Other",
+   "aliases": [],
+   "lat": 7.7448809,
+   "lng": 4.5438709,
+   "verified": true
+  },
+  {
+   "id": "mountain",
+   "name": "Mountain",
+   "category": "Other",
+   "aliases": [],
+   "lat": null,
+   "lng": null,
+   "verified": false
+  },
+  {
+   "id": "law-library",
+   "name": "Law Library",
+   "category": "Academic",
+   "aliases": [],
+   "lat": 7.7447201,
+   "lng": 4.5467899,
+   "verified": true
   }
-
  ],
  "junctions": [],
  "edges": []
 }
+
+
+
+
+
+
