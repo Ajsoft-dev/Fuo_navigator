@@ -77,9 +77,9 @@ export default function Page(){
 
  return <main className="mx-auto max-w-3xl space-y-4 p-4 pb-24">
   <header className="rounded-xl bg-[#08783D] p-4 text-white"> 
- <p className="text-xl font-bold">FUO Navigatator</p></header>
+ <p className="text-xl font-bold">FUO Navigator</p></header>
 
-  {view==="home"&&<><h1 className="text-3xl font-bold text-[#08783D]">Hello, welcome to FUO!</h1><p>Your guide to finding your way around Fountain University, Osogbo.</p>{photo("Evening View from Fountain University, Osogbo.jpg","Evening view of campus")}{search}
+  {view==="home"&&<><h1 className="text-3xl font-bold text-[#08783D]">Hello, welcome to FUO Campus!</h1><p>Your guide to finding your way around Fountain University, Osogbo.</p>{photo("Evening View from Fountain University, Osogbo.jpg","Evening view of campus")}{search}
    {q?list(hits):<><h2 className="font-semibold">Where are you?</h2><button className="btn" onClick={detect}>Detect my location</button><p>{msg}</p>{select("Starting point",from,setFrom)}
    <h2 className="font-semibold">Popular locations</h2>{list(places.filter(p=>["library","admission-office","adegunwa-hostel","mosque","old-gate","new-gate","sambo"].includes(p.id)))}
    <h2 className="font-semibold">Around campus</h2>{[["Buildings on Fountain University.jpg","Multipurpose hall"],["Locations on Fountain University 01.jpg","NASFAT Eti-Osa lecture hall"],["Locations on Fountain University 02.jpg","School of Postgraduate Studies"],["Facility on Fountain University.jpg","Digital Economy Centre"]].map(([f,a])=><div key={f}>{photo(f,a)}</div>)}</>}</>}
